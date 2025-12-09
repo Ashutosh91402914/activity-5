@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Tech Learn Blog</title>
+</head>
+<body>
+
+    <!-- Blog Header -->
+    <header>
+        <h1>Tech Learn Blog</h1>
+        <p>A simple educational blog about technology (made by a B.Tech first year student).</p>
+    </header>
+    <hr>
+
+    <!-- Navigation / Categories -->
+    <nav>
+        <b>Categories:</b>
+        <a href="#programming">Programming</a> |
+        <a href="#webdev">Web Development</a> |
+        <a href="#ai">Artificial Intelligence</a>
+    </nav>
+    <hr>
+
+    <!-- Main Blog Content -->
+    <section id="programming">
+        <h2>Introduction to Programming</h2>
+        <p><i>Posted on 09 Dec 2025 | Category: Programming | Tags: C, Basics, Logic</i></p>
+
+        <p>
+            Programming means giving instructions to the computer to perform a task.
+            Popular beginner languages are C, Python and Java. Learning programming
+            helps to develop logical thinking and problem solving skills.
+        </p>
+
+        <p>
+            In first year B.Tech, students usually start with C language where they learn
+            variables, loops, functions and arrays.
+        </p>
+
+        <p><b>Tags:</b> <span>#programming</span> <span>#C_language</span> <span>#beginners</span></p>
+    </section>
+    <hr>
+
+    <section id="webdev">
+        <h2>What is Web Development?</h2>
+        <p><i>Posted on 05 Dec 2025 | Category: Web Development | Tags: HTML, CSS</i></p>
+
+        <p>
+            Web development is the process of creating websites for the internet.
+            Frontend uses HTML, CSS and JavaScript to design the pages that users see.
+        </p>
+
+        <p><b>Tags:</b> <span>#HTML</span> <span>#CSS</span> <span>#frontend</span></p>
+    </section>
+    <hr>
+
+    <section id="ai">
+        <h2>Artificial Intelligence Basics</h2>
+        <p><i>Posted on 01 Dec 2025 | Category: Artificial Intelligence | Tags: AI, ML</i></p>
+
+        <p>
+            Artificial Intelligence (AI) is the field where machines are made to think
+            and act like humans in some tasks such as recognition and decision making.
+        </p>
+
+        <p><b>Tags:</b> <span>#AI</span> <span>#MachineLearning</span></p>
+    </section>
+    <hr>
+
+    <!-- Commenting System (simple form) -->
+    <section id="comments">
+        <h2>Leave a Comment</h2>
+        <p>You can share your feedback or questions about any post.</p>
+
+        <form>
+            <label for="cname">Name:</label><br>
+            <input type="text" id="cname" name="cname" placeholder="Enter your name" required><br><br>
+
+            <label for="cemail">Email:</label><br>
+            <input type="email" id="cemail" name="cemail" placeholder="Enter your email" required><br><br>
+
+            <label for="cpost">Post Topic:</label><br>
+            <select id="cpost" name="cpost">
+                <option value="programming">Introduction to Programming</option>
+                <option value="webdev">What is Web Development?</option>
+                <option value="ai">Artificial Intelligence Basics</option>
+            </select><br><br>
+
+            <label for="cmessage">Your Comment:</label><br>
+            <textarea id="cmessage" name="cmessage" rows="4" cols="40"
+                      placeholder="Write your comment here..." required></textarea><br><br>
+
+            <button type="submit">Submit Comment</button>
+            <button type="reset">Reset</button>
+        </form>
+    </section>
+    <hr>
+
+    <!-- Sidebar with Category List and Tags -->
+    <aside>
+        <h3>Blog Categories</h3>
+        <ul>
+            <li>Programming</li>
+            <li>Web Development</li>
+            <li>Artificial Intelligence</li>
+        </ul>
+
+        <h3>Popular Tags</h3>
+        <p>#technology #coding #students #learning</p>
+    </aside>
+    <hr>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Tech Learn Blog | Educational blog by a B.Tech student</p>
+    </footer>
+
+</body>
+</html>
